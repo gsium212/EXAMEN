@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "158988706761",
+    "project_id": "entrevista-mvp",
+    "storage_bucket": "entrevista-mvp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:158988706761:android:0b0246fc527eb9bac83e18",
+        "android_client_info": {
+          "package_name": "com.gsium.examen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3Os-EYlVXdGVoEI2IZz3Yro4XUERgUeo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

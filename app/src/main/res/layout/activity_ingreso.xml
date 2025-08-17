@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".IngresoActivity">
+
+    <!-- Imagen -->
+    <ImageView
+        android:id="@+id/image_view"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:scaleType="centerCrop"
+        android:background="?attr/colorSurfaceVariant"
+        android:contentDescription="Foto de la entrevista"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/field_orden"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:src="@tools:sample/avatars" />
+
+    <!-- Campo: ID de Orden -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/field_orden"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="ID de Orden"
+        app:layout_constraintTop_toBottomOf="@id/image_view"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/field_descripcion"
+        android:layout_marginTop="16dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_text_orden"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Campo: Descripción -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/field_descripcion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Descripción"
+        app:layout_constraintTop_toBottomOf="@id/field_orden"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/field_periodista"
+        android:layout_marginTop="16dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_text_descripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Campo: Periodista -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/field_periodista"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Nombre del Periodista"
+        app:layout_constraintTop_toBottomOf="@id/field_descripcion"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/button_guardar_imagen"
+        android:layout_marginTop="16dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_text_periodista"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Botón: Guardar Imagen -->
+    <Button
+        android:id="@+id/button_guardar_imagen"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Guardar Imagen"
+        android:backgroundTint="@color/primary_blue"
+        android:textColor="@color/text_white"
+        app:rippleColor="#BBDEFB"
+        app:layout_constraintTop_toBottomOf="@id/field_periodista"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <!-- Botones inferiores: Grabar Audio y Guardar Entrevista -->
+    <Button
+        android:id="@+id/button_grabar_audio"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Grabar Audio"
+        android:backgroundTint="@color/danger_red"
+        android:textColor="@color/text_white"
+        app:rippleColor="#BBDEFB"
+        app:layout_constraintTop_toBottomOf="@id/button_guardar_imagen"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/button_guardar_entrevista"
+        app:layout_constraintHorizontal_bias="0.0"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="8dp" />
+
+    <Button
+        android:id="@+id/button_guardar_entrevista"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Guardar Entrevista"
+        android:backgroundTint="@color/primary_blue"
+        android:textColor="@color/text_white"
+        app:rippleColor="#BBDEFB"
+        app:layout_constraintTop_toBottomOf="@id/button_guardar_imagen"
+        app:layout_constraintStart_toEndOf="@id/button_grabar_audio"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="8dp" />
+
+    <Button
+        android:id="@+id/button_eliminar_entrevista"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#D32F2F"
+        android:text="Eliminar Entrevista"
+        android:textColor="@android:color/white"
+        app:cornerRadius="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/button_grabar_audio" />
+
+    <TextView
+        android:id="@+id/text_view_audio_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sin audio"
+        android:textColor="#E53935"
+        app:layout_constraintTop_toBottomOf="@id/button_grabar_audio"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

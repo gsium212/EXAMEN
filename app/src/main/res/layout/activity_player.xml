@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@color/primary_blue_dark">
+
+    <!-- Título / Descripción -->
+    <TextView
+        android:id="@+id/text_view_descripcion_player"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reproduciendo entrevista"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface"
+        android:gravity="center"
+        android:layout_marginBottom="48dp" />
+
+    <!-- Imagen del micrófono o ícono de audio -->
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_mic_64"
+        android:contentDescription="Reproduciendo audio"
+        android:layout_marginBottom="48dp" />
+
+    <!-- Botón Play/Pausa -->
+    <Button
+        android:id="@+id/btn_play_pause"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:text="Cargando..."
+        android:enabled="false"
+        style="?attr/materialButtonStyle" />
+
+    <!-- Botón Detener -->
+    <Button
+        android:id="@+id/btn_detener"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:text="Detener"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#607D8B"
+        style="?attr/materialButtonStyle" />
+
+</LinearLayout>
